@@ -60,7 +60,7 @@ HuSSSG4gwmAuamir45VteBiHYKpZwBjpV6Nr1VT3nDjz
 
 For another payment method, contact me on Discord: `peerless_x`.
 
-## License
+## About the Source
 
 This public repository contains API usage and support information only; the API implementation is maintained separately.
 
