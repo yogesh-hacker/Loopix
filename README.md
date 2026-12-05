@@ -4,24 +4,24 @@ A JSON API for searching GIFs from multiple providers.
 
 ## Usage
 
-Replace `<worker-url>` with the URL of the deployed Loopix Worker.
+The API is available at `https://loopix.yogeshkumarjamre1.workers.dev`.
 
 ### List providers
 
 ```http
-GET https://<worker-url>/api/v1/providers
+GET https://loopix.yogeshkumarjamre1.workers.dev/api/v1/providers
 ```
 
 ### Search GIFs
 
 ```http
-GET https://<worker-url>/api/v1/search?q=cat&provider=all&page=1&limit=20
+GET https://loopix.yogeshkumarjamre1.workers.dev/api/v1/search?q=cat&provider=all&page=1&limit=20
 ```
 
 Example:
 
 ```bash
-curl "https://<worker-url>/api/v1/search?q=cat&provider=all&page=1&limit=20"
+curl "https://loopix.yogeshkumarjamre1.workers.dev/api/v1/search?q=cat&provider=all&page=1&limit=20"
 ```
 
 Search parameters:
